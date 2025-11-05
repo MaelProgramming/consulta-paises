@@ -1,0 +1,13 @@
+{
+  "name": "consultas-paises",
+  "version": "1.0.0",
+  "description": "Consultas de Países",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
